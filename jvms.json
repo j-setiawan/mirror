@@ -1,0 +1,391 @@
+{
+    "cacheTimeInMillis": 5000,
+    "runtimes":[
+    	{
+    "version": "8.0.432",
+    "vendor": "Eclipse Temurin",
+    "os": "LINUX64",
+    "href": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u432-b06/OpenJDK8U-jdk_x64_linux_hotspot_8u432b06.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "Eclipse Temurin",
+    "os": "MAC64",
+    "href": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u432-b06/OpenJDK8U-jdk_x64_mac_hotspot_8u432b06.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "Eclipse Temurin",
+    "os": "WIN64",
+    "href": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u432-b06/OpenJDK8U-jdk_x64_windows_hotspot_8u432b06.zip"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "Eclipse Temurin",
+    "os": "WIN32",
+    "href": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u432-b06/OpenJDK8U-jdk_x86-32_windows_hotspot_8u432b06.zip"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Eclipse Temurin",
+    "os": "LINUX64",
+    "href": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.25%2B9/OpenJDK11U-jdk_x64_linux_hotspot_11.0.25_9.tar.gz"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Eclipse Temurin",
+    "os": "MAC64",
+    "href": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.25%2B9/OpenJDK11U-jdk_x64_mac_hotspot_11.0.25_9.tar.gz"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Eclipse Temurin",
+    "os": "WIN64",
+    "href": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.25%2B9/OpenJDK11U-jdk_x64_windows_hotspot_11.0.25_9.zip"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Eclipse Temurin",
+    "os": "WIN32",
+    "href": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.25%2B9/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.25_9.zip"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Eclipse Temurin",
+    "os": "LINUX64",
+    "href": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-jdk_x64_linux_hotspot_17.0.13_11.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Eclipse Temurin",
+    "os": "MAC64",
+    "href": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-jdk_x64_mac_hotspot_17.0.13_11.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Eclipse Temurin",
+    "os": "WIN64",
+    "href": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-jdk_x64_windows_hotspot_17.0.13_11.zip"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Eclipse Temurin",
+    "os": "WIN32",
+    "href": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-jdk_x86-32_windows_hotspot_17.0.13_11.zip"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "Eclipse Temurin",
+    "os": "LINUX64",
+    "href": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-jdk_x64_linux_hotspot_21.0.5_11.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "Eclipse Temurin",
+    "os": "MAC64",
+    "href": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-jdk_x64_mac_hotspot_21.0.5_11.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "Eclipse Temurin",
+    "os": "WIN64",
+    "href": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-jdk_x64_windows_hotspot_21.0.5_11.zip"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "Zulu Community Edition",
+    "os": "MAC64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu8.82.0.21-ca-fx-jdk8.0.432-macosx_x64.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "Zulu Community Edition",
+    "os": "LINUX64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu8.82.0.21-ca-fx-jdk8.0.432-linux_x64.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "Zulu Community Edition",
+    "os": "LINUX32",
+    "href": "https://cdn.azul.com/zulu/bin/zulu8.82.0.21-ca-fx-jdk8.0.432-linux_i686.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "Zulu Community Edition",
+    "os": "WIN64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu8.82.0.21-ca-fx-jdk8.0.432-win_x64.zip"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "Zulu Community Edition",
+    "os": "WIN32",
+    "href": "https://cdn.azul.com/zulu/bin/zulu8.82.0.21-ca-fx-jdk8.0.432-win_i686.zip"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Zulu Community Edition",
+    "os": "MAC64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu11.76.21-ca-fx-jdk11.0.25-macosx_x64.tar.gz"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Zulu Community Edition",
+    "os": "WIN64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu11.76.21-ca-fx-jdk11.0.25-win_x64.zip"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Zulu Community Edition",
+    "os": "WIN32",
+    "href": "https://cdn.azul.com/zulu/bin/zulu11.76.21-ca-fx-jdk11.0.25-win_i686.zip"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Zulu Community Edition",
+    "os": "LINUX64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu11.76.21-ca-fx-jdk11.0.25-linux_x64.tar.gz"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Zulu Community Edition",
+    "os": "LINUX32",
+    "href": "https://cdn.azul.com/zulu/bin/zulu11.76.21-ca-fx-jdk11.0.25-linux_i686.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Zulu Community Edition",
+    "os": "MAC64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu17.54.21-ca-fx-jdk17.0.13-macosx_x64.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Zulu Community Edition",
+    "os": "LINUX64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu17.54.21-ca-fx-jdk17.0.13-linux_x64.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Zulu Community Edition",
+    "os": "LINUX32",
+    "href": "https://cdn.azul.com/zulu/bin/zulu17.54.21-ca-fx-jdk17.0.13-linux_i686.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Zulu Community Edition",
+    "os": "WIN64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu17.54.21-ca-fx-jdk17.0.13-win_x64.zip"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Zulu Community Edition",
+    "os": "WIN32",
+    "href": "https://cdn.azul.com/zulu/bin/zulu17.54.21-ca-fx-jdk17.0.13-win_i686.zip"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "Zulu Community Edition",
+    "os": "MAC64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu21.38.21-ca-fx-jdk21.0.5-macosx_x64.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "Zulu Community Edition",
+    "os": "LINUX64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu21.38.21-ca-fx-jdk21.0.5-linux_x64.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "Zulu Community Edition",
+    "os": "WIN64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu21.38.21-ca-fx-jdk21.0.5-win_x64.zip"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "BellSoft Liberica",
+    "os": "MAC64",
+    "href": "https://download.bell-sw.com/java/8u432+7/bellsoft-jdk8u432+7-macos-amd64-full.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "BellSoft Liberica",
+    "os": "LINUX64",
+    "href": "https://download.bell-sw.com/java/8u432+7/bellsoft-jdk8u432+7-linux-amd64-full.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "BellSoft Liberica",
+    "os": "LINUX32",
+    "href": "https://download.bell-sw.com/java/8u432+7/bellsoft-jdk8u432+7-linux-i586-full.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "BellSoft Liberica",
+    "os": "WIN64",
+    "href": "https://download.bell-sw.com/java/8u432+7/bellsoft-jdk8u432+7-windows-amd64-full.zip"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "BellSoft Liberica",
+    "os": "WIN32",
+    "href": "https://download.bell-sw.com/java/8u432+7/bellsoft-jdk8u432+7-windows-i586-full.zip"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "BellSoft Liberica",
+    "os": "MAC64",
+    "href": "https://download.bell-sw.com/java/11.0.25+11/bellsoft-jdk11.0.25+11-macos-amd64-full.tar.gz"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "BellSoft Liberica",
+    "os": "WIN64",
+    "href": "https://download.bell-sw.com/java/11.0.25+11/bellsoft-jdk11.0.25+11-windows-amd64-full.zip"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "BellSoft Liberica",
+    "os": "WIN32",
+    "href": "https://download.bell-sw.com/java/11.0.25+11/bellsoft-jdk11.0.25+11-windows-i586-full.zip"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "BellSoft Liberica",
+    "os": "LINUX64",
+    "href": "https://download.bell-sw.com/java/11.0.25+11/bellsoft-jdk11.0.25+11-linux-amd64-full.tar.gz"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "BellSoft Liberica",
+    "os": "LINUX32",
+    "href": "https://download.bell-sw.com/java/11.0.25+11/bellsoft-jdk11.0.25+11-linux-i586.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "BellSoft Liberica",
+    "os": "MAC64",
+    "href": "https://download.bell-sw.com/java/17.0.13+12/bellsoft-jdk17.0.13+12-macos-amd64-full.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "BellSoft Liberica",
+    "os": "LINUX64",
+    "href": "https://download.bell-sw.com/java/17.0.13+12/bellsoft-jdk17.0.13+12-linux-amd64-full.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "BellSoft Liberica",
+    "os": "LINUX32",
+    "href": "https://download.bell-sw.com/java/17.0.13+12/bellsoft-jdk17.0.13+12-linux-i586.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "BellSoft Liberica",
+    "os": "WIN64",
+    "href": "https://download.bell-sw.com/java/17.0.13+12/bellsoft-jdk17.0.13+12-windows-amd64-full.zip"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "BellSoft Liberica",
+    "os": "WIN32",
+    "href": "https://download.bell-sw.com/java/17.0.13+12/bellsoft-jdk17.0.13+12-windows-i586-full.zip"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "BellSoft Liberica",
+    "os": "MAC64",
+    "href": "https://download.bell-sw.com/java/21.0.5+11/bellsoft-jdk21.0.5+11-macos-amd64-full.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "BellSoft Liberica",
+    "os": "LINUX64",
+    "href": "https://download.bell-sw.com/java/21.0.5+11/bellsoft-jdk21.0.5+11-linux-amd64-full.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "BellSoft Liberica",
+    "os": "LINUX32",
+    "href": "https://download.bell-sw.com/java/21.0.5+11/bellsoft-jdk21.0.5+11-linux-i586.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "BellSoft Liberica",
+    "os": "WIN64",
+    "href": "https://download.bell-sw.com/java/21.0.5+11/bellsoft-jdk21.0.5+11-windows-amd64-full.zip"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "BellSoft Liberica",
+    "os": "WIN32",
+    "href": "https://download.bell-sw.com/java/21.0.5+11/bellsoft-jdk21.0.5+11-windows-i586-full.zip"
+  }
+],
+    "runtimes_1.6": [
+        {
+    "version": "11.0.25",
+    "vendor": "Eclipse Temurin",
+    "os": "MACARM64",
+    "href": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.25+9/OpenJDK11U-jdk_aarch64_mac_hotspot_11.0.25_9.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Eclipse Temurin",
+    "os": "MACARM64",
+    "href": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13+11/OpenJDK17U-jdk_aarch64_mac_hotspot_17.0.13_11.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "Eclipse Temurin",
+    "os": "MACARM64",
+    "href": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5+11/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.5_11.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "Zulu Community Edition",
+    "os": "MACARM64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu8.82.0.21-ca-fx-jdk8.0.432-macosx_aarch64.tar.gz"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "Zulu Community Edition",
+    "os": "MACARM64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu11.76.21-ca-fx-jdk11.0.25-macosx_aarch64.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "Zulu Community Edition",
+    "os": "MACARM64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu17.54.21-ca-fx-jdk17.0.13-macosx_aarch64.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "Zulu Community Edition",
+    "os": "MACARM64",
+    "href": "https://cdn.azul.com/zulu/bin/zulu21.38.21-ca-fx-jdk21.0.5-macosx_aarch64.tar.gz"
+  },
+  {
+    "version": "8.0.432",
+    "vendor": "BellSoft Liberica",
+    "os": "MACARM64",
+    "href": "https://download.bell-sw.com/java/8u432+7/bellsoft-jdk8u432+7-macos-aarch64-full.tar.gz"
+  },
+  {
+    "version": "11.0.25",
+    "vendor": "BellSoft Liberica",
+    "os": "MACARM64",
+    "href": "https://download.bell-sw.com/java/11.0.25+11/bellsoft-jdk11.0.25+11-macos-aarch64-full.tar.gz"
+  },
+  {
+    "version": "17.0.13",
+    "vendor": "BellSoft Liberica",
+    "os": "MACARM64",
+    "href": "https://download.bell-sw.com/java/17.0.13+12/bellsoft-jdk17.0.13+12-macos-aarch64-full.tar.gz"
+  },
+  {
+    "version": "21.0.5",
+    "vendor": "BellSoft Liberica",
+    "os": "MACARM64",
+    "href": "https://download.bell-sw.com/java/21.0.5+11/bellsoft-jdk21.0.5+11-macos-aarch64-full.tar.gz"
+  }
+ ]
+}
